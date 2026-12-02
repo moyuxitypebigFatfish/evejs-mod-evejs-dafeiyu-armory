@@ -5,16 +5,16 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复了一些已知问题",
+  "changelog": "统一了蓝鲸级，魔狼级，以及泰坦会战解锁mod的基线",
   "conflicts": [],
   "delisted": false,
-  "description": "大肥鱼武装库的抗性装备合集：护盾增强器 77825（四抗 -65%、20GJ、30 秒）、独立电压薄膜 15453（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³、metaLevel 15）与独立损伤控制 22893（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³、metaLevel 15，仅可装一个）。科尔马克 15210 与 W-634 41211 均保持官方值，不再改名、不再改写；15453 使用原未发布的 Shaqil 热能薄膜槽位，22893 使用原未发布的 'Gonzo' Damage Control I 槽位。客户端 types/typedogma/本地化/专属图标随服务端首启自动安装，服务端 typeDogma+itemTypes+SDE 与吉他 4-4 市场同步。",
+  "description": "大肥鱼武装库的抗性装备合集：护盾增强器 77825（四抗 -65%、20GJ、30 秒）、独立电压薄膜 15453（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³、metaLevel 15）与独立损伤控制 22893（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³、metaLevel 15，仅可装一个）。科尔马克 15210 与 W-634 41211 均保持官方值，不再改名、不再改写；15453 使用原未发布的 Shaqil 热能薄膜槽位，22893 使用原未发布的 'Gonzo' Damage Control I 槽位。客户端 types/typedogma/本地化/专属图标随服务端首启自动安装，并作为统一静态表基线：蓝鲸级 990002/990003、魔狼级 990001、泰坦会战装备与吉他部署星城的客户端补丁均已收编；启动时只在武装库版本一致且自有装备行仍在时把客户端当前态收编为新基线，不再整表覆盖其它模组。以后客户端静态表更新只需更新本模组。服务端 typeDogma+itemTypes+SDE 与吉他 4-4 市场同步。",
   "displayName": "大肥鱼武装库之抗性装备",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v1.8.3/evejs-dafeiyu-armory-1.8.3.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v1.9.1/evejs-dafeiyu-armory-1.9.1.zip"
     }
   ],
   "evejsVersions": [
@@ -29,14 +29,14 @@
   ],
   "history": [],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-11-29",
+  "publishedAt": "2026-12-02",
   "readme": [
     "三件彼此独立的抗性装备："
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
   "requiresRestart": true,
-  "sha256": "746704d2d84ccac278dfa8bf4f61daf08ba92af71a0f5b1e001647fbd6dc253b",
-  "sizeBytes": 11965636,
+  "sha256": "e7087ec2e1f57a78ce1336df7b0a44c1aadcd446bdf246e5cdcaa1e84ba06523",
+  "sizeBytes": 12039478,
   "tags": [
     "装备",
     "护盾",
@@ -47,5 +47,5 @@
     "官员",
     "下载即用"
   ],
-  "version": "1.8.3"
+  "version": "1.9.1"
 }
