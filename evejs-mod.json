@@ -5,16 +5,16 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "统一了魔狼，蓝鲸跟泰坦会战解锁的基线，id重新设置，不会跟晨曦冲突了，",
+  "changelog": "新增了大肥鱼氏鱼雷发射器，重快导发射器跟巡航导弹发射器，以及收录了万象级的基线",
   "conflicts": [],
   "delisted": false,
-  "description": "三件抗性装备：护盾增强器 990006（四抗 -65%、20GJ、30 秒）、电压薄膜 990004（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³）与损伤控制 990005（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³，仅可装一个）。1.9.1 起三件全部迁到真正空闲的自定义 typeID；原 15453/22893/77825 已恢复为 Shaqil 电压薄膜、'Gonzo' 损伤控制与 Jovian Symbolic Navigator 官方物品。1.9.2 修高 ID 图标：客户端把 ≥350000 的 typeID 当 Dust 类型，只查 dusticons.static；本版把 990004/990005/990006 的 iconFile 写进该表并随 clientRes 安装，不占官方槽位、不改客户端代码。客户端 types/typedogma/本地化/图标随服务端首启自动安装，并作为统一静态表基线；自捕获只认 990004/990005/990006 的 nameID/descriptionID/groupID 签名，干净客户端不会被原版行误收编。服务端 typeDogma+itemTypes+SDE 与吉他 4-4 市场同步。从 1.8.x/1.9.0 升级请先运行 tools\\migrate-1.9.1.js。",
-  "displayName": "大肥鱼武装库之抗性装备",
+  "description": "七件大肥鱼装备。抗性三件：护盾增强器 990006（四抗 -65%、20GJ、30 秒）、电压薄膜 990004（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³）、损伤控制 990005（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³，仅可装一个）。导弹四件（2.0.0 新增）：多重弹道控制系统 990008（伤害 +15%、射速 +15%、CPU 20、体积 3m³、衍生 20）、鱼雷发射器 990009（6 秒射速、5 秒装填、容量 10、PG 1000）、巡航导弹发射器 990010（6.1 秒射速、5 秒装填、容量 12、PG 1000）、重型快速导弹发射器 990011（2.1 秒射速、15 秒装填、容量 10、PG 800）。全部走空闲自定义 typeID，原 15453/22893/77825 已恢复官方物品。客户端 types/typedogma/本地化/图标随服务端首启自动安装，并作为统一静态表基线；服务端 typeDogma+itemTypes+SDE 同步。从 1.8.x/1.9.x 升级无需迁移脚本。",
+  "displayName": "大肥鱼武装库（抗性三件 + 导弹四件）",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v1.9.3/evejs-dafeiyu-armory-1.9.3.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.0.6/evejs-dafeiyu-armory-2.0.6.zip"
     }
   ],
   "evejsVersions": [
@@ -29,23 +29,22 @@
   ],
   "history": [],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-03",
   "readme": [
     "三件彼此独立的抗性装备："
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
   "requiresRestart": true,
-  "sha256": "0675923af78636138314bfd5b0d70e7f3889d3dc2b61001cbdb9aaa039559e2d",
-  "sizeBytes": 12065941,
+  "sha256": "ba1b5ddd82ab823449751d39e1d24a09613a520b49bd88fb60e21eaee5c6555f",
+  "sizeBytes": 12116607,
   "tags": [
     "装备",
-    "护盾",
-    "装甲",
-    "结构",
     "抗性",
-    "损伤控制",
+    "导弹",
+    "弹道控制",
+    "发射器",
     "官员",
     "下载即用"
   ],
-  "version": "1.9.3"
+  "version": "2.0.6"
 }
