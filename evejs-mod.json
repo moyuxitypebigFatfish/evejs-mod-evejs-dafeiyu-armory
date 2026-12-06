@@ -5,16 +5,16 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "新增了大肥鱼氏鱼雷发射器，重快导发射器跟巡航导弹发射器，以及收录了万象级的基线",
+  "changelog": "新增能量系装备",
   "conflicts": [],
   "delisted": false,
-  "description": "七件大肥鱼装备。抗性三件：护盾增强器 990006（四抗 -65%、20GJ、30 秒）、电压薄膜 990004（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³）、损伤控制 990005（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³，仅可装一个）。导弹四件（2.0.0 新增）：多重弹道控制系统 990008（伤害 +15%、射速 +15%、CPU 20、体积 3m³、衍生 20）、鱼雷发射器 990009（6 秒射速、5 秒装填、容量 10、PG 1000）、巡航导弹发射器 990010（6.1 秒射速、5 秒装填、容量 12、PG 1000）、重型快速导弹发射器 990011（2.1 秒射速、15 秒装填、容量 10、PG 800）。全部走空闲自定义 typeID，原 15453/22893/77825 已恢复官方物品。客户端 types/typedogma/本地化/图标随服务端首启自动安装，并作为统一静态表基线；服务端 typeDogma+itemTypes+SDE 同步。从 1.8.x/1.9.x 升级无需迁移脚本。",
-  "displayName": "大肥鱼武装库（抗性三件 + 导弹四件）",
+  "description": "十件大肥鱼装备。抗性三件：护盾增强器 990006（四抗 -65%、20GJ、30 秒）、电压薄膜 990004（四抗 -50%、装甲值 +20%、CPU 10 / PG 1、体积 3m³）、损伤控制 990005（护盾/装甲四抗 30%、结构四抗 65%、结构值 80、CPU 10 / PG 1、体积 3m³，仅可装一个）。导弹四件：多重弹道控制系统 990008、鱼雷发射器 990009、巡航导弹发射器 990010、重型快速导弹发射器 990011。旗舰三件：四联超级脉冲激光器 990013、改良型散热槽 990014、旗舰级电容器电池 990015。客户端 types/typedogma/本地化/typelist/infobubbles/skins/dogmaeffects 随服务端首启自动安装，并作为统一静态表基线；服务端 typeDogma+itemTypes+SDE 同步。2.1.11 基线同步神祇级 1.0.12（伤害 50% / 射速 10% / 特有 50%）。",
+  "displayName": "大肥鱼武装库（十件装备 + 神祇级效果基线）",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.0.6/evejs-dafeiyu-armory-2.0.6.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.1.12/evejs-dafeiyu-armory-2.1.12.zip"
     }
   ],
   "evejsVersions": [
@@ -29,14 +29,14 @@
   ],
   "history": [],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-06",
   "readme": [
     "三件彼此独立的抗性装备："
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
   "requiresRestart": true,
-  "sha256": "ba1b5ddd82ab823449751d39e1d24a09613a520b49bd88fb60e21eaee5c6555f",
-  "sizeBytes": 12116607,
+  "sha256": "271334f80951954c72d4a5269530c745cfa6af8639c405f60235e1673f9a8946",
+  "sizeBytes": 13853968,
   "tags": [
     "装备",
     "抗性",
@@ -46,5 +46,5 @@
     "官员",
     "下载即用"
   ],
-  "version": "2.0.6"
+  "version": "2.1.12"
 }
