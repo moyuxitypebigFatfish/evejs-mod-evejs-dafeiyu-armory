@@ -4,17 +4,17 @@
     "keyId": "8596438f3c87",
     "name": "神秘大肥鱼"
   },
-  "category": "玩法",
-  "changelog": "删除了之前的废案残留",
+  "category": "装备",
+  "changelog": "新增旗舰装备。",
   "conflicts": [],
   "delisted": false,
-  "description": "十五件大肥鱼装备。抗性三件：护盾增强器 990006、电压薄膜 990004、损伤控制 990005。导弹四件：多重弹道控制系统 990008、鱼雷发射器 990009、巡航导弹发射器 990010、重型快速导弹发射器 990011。旗舰三件：四联超级脉冲激光器 990013、改良型散热槽 990014、旗舰级电容器电池 990015。冥王级配套五件：战舰辅助单元 990018、全方位索敌增强器 990019、全方位索敌连接 990020、无人机伤害增效装置 990021、联网感应器阵列 990022。客户端 types/typedogma/本地化/dusticons 随服务端首启自动安装，并作为统一静态表基线（已含神祇级与冥王级）；服务端 typeDogma+itemTypes+SDE 同步。2.3.0 修复冥王级图标/跃迁速度/舰载机挂舱，并重建 dusticons；修正武装库基线覆盖。2.3.3 修复五件冥王级装备 itemTypes 缺 categoryID=7，服务端新生成的物品不再以 categoryID 0 落入货舱。2.3.4 五件冥王级装备进入星域市场：吉他 4-4 等 25 个空间站铺货，克隆官员型价格 ×3，随模组首启自动补齐。2.3.6 对齐清单与 gear.json 版本号（此前 2.3.5 / 2.3.4 不一致），并清理对旧 build 的注释；本包客户端基线为 build 3724492。",
-  "displayName": "大肥鱼武装库（十五件装备 + 冥王级基线）",
+  "description": "大肥鱼武装库：二十四件装备。抗性三件：护盾增强器 990006、电压薄膜 990004、损伤控制 990005；导弹四件 990008-990011；旗舰三件 990013-990015；冥王级配套五件 990018-990022；巴哈姆特级配套九件 990024-990032（会战装备/护盾回充增量器/装甲维修器/护盾扩展装置/30000mm附甲板/改良型会战稳定器/超大型鱼雷发射器/四联800mm频射加农炮/四联3500mm会战火炮）。客户端 types/typedogma/本地化作为统一静态表基线（已含神祇级与冥王级）；2.4.x：会战装备的跟踪加成改挂官方会战效果 6582（LocationModifier，160←767 postPercent），资本炮同样吃加成；修正 2.4.0 误改 typelist 的问题（该表与物品数据库无关，已回滚为原生）。 2.4.8：九件客户端 variationParent 归零、990031/990032 补 1944=990023，verify 增加客户端落盘 md5 对账。",
+  "displayName": "大肥鱼武装库",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.3.9/evejs-dafeiyu-armory-2.3.9.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.4.9/evejs-dafeiyu-armory-2.4.9.zip"
     }
   ],
   "evejsVersions": [
@@ -29,22 +29,20 @@
   ],
   "history": [],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-19",
   "readme": [
     "三件彼此独立的抗性装备："
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
   "requiresRestart": true,
-  "sha256": "65c5dd0ad678ffe2fae7b0b8ae79d2baf6f032922a65ba2198afb5ee2fad3a6f",
-  "sizeBytes": 15448990,
+  "sha256": "addb67f2a7ee7478b9584dab5d78c4d7d357d186617857b404a4686480de0d68",
+  "sizeBytes": 15740618,
   "tags": [
     "装备",
     "抗性",
     "导弹",
     "旗舰",
-    "冥王级",
-    "官员",
-    "下载即用"
+    "冥王级"
   ],
-  "version": "2.3.9"
+  "version": "2.4.9"
 }
