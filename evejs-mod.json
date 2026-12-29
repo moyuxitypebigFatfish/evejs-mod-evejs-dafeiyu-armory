@@ -5,16 +5,16 @@
     "name": "神秘大肥鱼"
   },
   "category": "装备",
-  "changelog": "适配了1223版本",
+  "changelog": "新增镇星级适配装备",
   "conflicts": [],
   "delisted": false,
-  "description": "大肥鱼武装库：二十四件装备。抗性三件：护盾增强器 990006、电压薄膜 990004、损伤控制 990005；导弹四件 990008-990011；旗舰三件 990013-990015；冥王级配套五件 990018-990022；巴哈姆特级配套九件 990024-990032（会战装备/护盾回充增量器/装甲维修器/护盾扩展装置/30000mm附甲板/改良型会战稳定器/超大型鱼雷发射器/四联800mm频射加农炮/四联3500mm会战火炮）。客户端 types/typedogma/本地化作为统一静态表基线（已含神祇级与冥王级）；2.4.x：会战装备的跟踪加成改挂官方会战效果 6582（LocationModifier，160←767 postPercent），资本炮同样吃加成；修正 2.4.0 误改 typelist 的问题（该表与物品数据库无关，已回滚为原生）。 2.4.8：九件客户端 variationParent 归零、990031/990032 补 1944=990023，verify 增加客户端落盘 md5 对账。 2.4.10：服务端 effectTypesByID[6582] 补 160←767 跟踪修改器，与客户端一致；gear/manifest/CHANGELOG 版本对齐。",
+  "description": "大肥鱼武装库：二十八件装备。抗性三件：护盾增强器 990006、电压薄膜 990004、损伤控制 990005；导弹四件 990008-990011；旗舰三件 990013-990015；冥王级配套五件 990018-990022；巴哈姆特级配套九件 990024-990032（会战装备/护盾回充增量器/装甲维修器/护盾扩展装置/30000mm附甲板/改良型会战稳定器/超大型鱼雷发射器/四联800mm频射加农炮/四联3500mm会战火炮）。客户端 types/typedogma/本地化作为统一静态表基线（已含神祇级与冥王级）；2.4.x：会战装备的跟踪加成改挂官方会战效果 6582（LocationModifier，160←767 postPercent），资本炮同样吃加成；修正 2.4.0 误改 typelist 的问题（该表与物品数据库无关，已回滚为原生）。 2.4.8：九件客户端 variationParent 归零、990031/990032 补 1944=990023，verify 增加客户端落盘 md5 对账。 2.5.0：并入镇星级掠夺舰配套四件装备 990034 镇星堡垒装备 / 990035 电弧弦投射器 / 990036 闪电 L / 990037 改良型电弧弦调谐系统，客户端静态表基线同步为含 990033 与镇星级全部自定义效果；gear 2.5.0、清单 2.5.0、CHANGELOG 对齐。 2.5.1：990034 补 1302=990033 只能装配于镇星级；客户端/武装库静态表基线对齐镇星级 1.0.1；verify 扩展至十三件。 2.5.2：闪电 L 体积 0.01 m³；镇星堡垒 6658 默认启用。2.5.3：大肥鱼电弧弦投射器（990035）伤害量调整 3.2→2.2、8037 主动效果 isDefault=1（修复被动装备提示）；静态表基线与镇星级 1.0.7 对齐。 2.5.4：闪电 L 四种伤害 666→500；990035/990036/990037 variationParentTypeID 分别 54750/54777/54973（恢复 Show Info 衍生型页签）；客户端静态表基线同步镇星级 1.0.8。",
   "displayName": "大肥鱼武装库",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.4.14/evejs-dafeiyu-armory-2.4.14.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.5.12/evejs-dafeiyu-armory-2.5.12.zip"
     }
   ],
   "evejsVersions": [
@@ -31,14 +31,14 @@
   ],
   "history": [],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-29",
   "readme": [
     "三件彼此独立的抗性装备："
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
   "requiresRestart": true,
-  "sha256": "ee9be9eda2aa5a2c3f364dc2f8a6739f3a34863bf7bcee5276b7e4e02b7892dc",
-  "sizeBytes": 15579695,
+  "sha256": "7a5b2e6643e30f122a17f0d7024771987a53be4baa7820d415d97da8b791488d",
+  "sizeBytes": 15651299,
   "tags": [
     "装备",
     "抗性",
@@ -46,5 +46,5 @@
     "旗舰",
     "冥王级"
   ],
-  "version": "2.4.14"
+  "version": "2.5.12"
 }
